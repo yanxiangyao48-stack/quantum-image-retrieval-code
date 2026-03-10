@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Quantum Image Retrieval: Conflict-Graph QUBO Solver"
+message: "If you use this code, please cite the software record below."
+type: software
+authors:
+  - family-names: "Yan"
+    given-names: "Xiangyao"
+  - family-names: "Zhao"
+    given-names: "Tong"
+repository-code: "https://github.com/yanxiangyao48-stack/quantum-image-retrieval-code.git"
+license: "MIT"
+version: "0.1.0"
+date-released: "2026-03-08"

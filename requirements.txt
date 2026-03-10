@@ -1,0 +1,5 @@
+numpy>=1.24
+networkx>=3.0
+# Install Kaiwu SDK according to your official access channel.
+# Example placeholder (may not work in public PyPI):
+# kaiwu
